@@ -19,4 +19,4 @@ const Navbar = () => {
   );
 };
 
-expor
+export default Navbar;
